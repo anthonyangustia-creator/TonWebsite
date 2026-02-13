@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Alex Alcaraz | Official Website</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13ec5b",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102216",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Lexend', sans-serif; }
+        .masonry-item { break-inside: avoid; margin-bottom: 1.5rem; }
+        .masonry-grid { columns: 1; }
+        @media (min-width: 768px) { .masonry-grid { columns: 2; } }
+        @media (min-width: 1024px) { .masonry-grid { columns: 3; } }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 selection:bg-primary selection:text-black">
+<!-- Navigation -->
+<nav class="fixed top-0 w-full z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/10">
+<div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center">
+<span class="text-background-dark font-extrabold text-xl">AA</span>
+</div>
+<span class="font-display font-bold text-xl tracking-tighter">ALCARAZ</span>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="hover:text-primary transition-colors font-medium" href="#bio">Bio</a>
+<a class="hover:text-primary transition-colors font-medium" href="#gallery">Gallery</a>
+<a class="hover:text-primary transition-colors font-medium" href="#videos">Videos</a>
+<a class="hover:text-primary transition-colors font-medium" href="#calendar">Calendar</a>
+<a class="bg-primary/10 hover:bg-primary/20 text-primary px-4 py-2 rounded-lg transition-all font-semibold" href="#fan-zone">Fan Zone</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 hover:bg-primary/10 rounded-full transition-colors">
+<span class="material-icons">search</span>
+</button>
+<button class="md:hidden p-2 hover:bg-primary/10 rounded-full transition-colors">
+<span class="material-icons">menu</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative h-screen flex items-end overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="Alex Alcaraz mid-swing in a professional match" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxzE4K9Y0-X33PCDjCk6OCINPq0J7Rgq_pqyqeBIQ-BZ_bCT4yoZ2BMdKHssEoJ4G3zHhdKiQ_t8O82ZJVQDP3eGNI6_-Wc89Gys56-NHFuTlRctG8sPsnimksV62abC-Psi-Zp9S89i7pDPYWdU51N-tw8XokN2h_fN-9-1Pyv4V1bnp_bxRMdJmEFLZhN41hQH3MUahr82ftOBi26Uu7EkpR5FX92aw3IahWfJEuSXqmpZQ6g2e__7GH5by07Rpxjw2eaQZRlrkl"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark via-background-dark/60 to-transparent"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-background-dark/80 via-transparent to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-6 pb-24 w-full">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary text-background-dark font-bold text-xs uppercase tracking-widest mb-6">
+<span class="material-icons text-sm">workspace_premium</span> ATP World No. 1
+            </div>
+<h1 class="text-7xl md:text-9xl font-extrabold font-display leading-[0.85] mb-8 tracking-tighter">
+                ALEX<br/><span class="text-primary">ALCARAZ</span>
+</h1>
+<!-- Key Stats Overlay -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8 bg-white/5 backdrop-blur-xl p-8 rounded-2xl border border-white/10">
+<div>
+<p class="text-slate-400 text-xs uppercase font-bold tracking-widest mb-1">Age</p>
+<p class="text-2xl font-bold">21</p>
+</div>
+<div>
+<p class="text-slate-400 text-xs uppercase font-bold tracking-widest mb-1">Plays</p>
+<p class="text-2xl font-bold">Right-Handed</p>
+</div>
+<div>
+<p class="text-slate-400 text-xs uppercase font-bold tracking-widest mb-1">Birthplace</p>
+<p class="text-2xl font-bold">El Palmar, ESP</p>
+</div>
+<div>
+<p class="text-slate-400 text-xs uppercase font-bold tracking-widest mb-1">Pro Since</p>
+<p class="text-2xl font-bold">2018</p>
+</div>
+</div>
+</div>
+</header>
+<main>
+<!-- Recent Matches / Gallery -->
+<section class="py-24 max-w-7xl mx-auto px-6" id="gallery">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+<div>
+<h2 class="text-4xl font-extrabold font-display mb-2">RECENT <span class="text-primary">MATCHES</span></h2>
+<p class="text-slate-400 max-w-xl">A glimpse into the high-intensity moments on the tour. Every set, every point, every victory.</p>
+</div>
+<button class="flex items-center gap-2 text-primary font-bold group">
+                    VIEW FULL GALLERY <span class="material-icons group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</div>
+<div class="masonry-grid gap-6">
+<div class="masonry-item relative group overflow-hidden rounded-xl bg-slate-800">
+<img class="w-full h-auto grayscale group-hover:grayscale-0 transition-all duration-500 scale-100 group-hover:scale-110" data-alt="Dynamic action shot of Alex on clay court" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrtctAQjvi612MsixZunLkXhe4tw7PwjGIJt-QbetwNQjQRbly3jdOPbxmqlpeD0tkpucUfaZaPIq_q4bprFpNnFC4C_SHg-OjwSqnq-qodN-kSuRAuZzMSlt8Dhl1bgJzO87TqONOTAyfgxvpICXhBmgkvu5ZfVOsEBcAwrM6fHANRP0wbUV7oxIq5BiuBZ5hR6Fsv3TMNMPhPJ8mx5X_lkZYW405tR5SmpUSLxyy3SmyWuWwY4HlSr8rHUimeNps73KsYSvt3IoN"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-6">
+<span class="text-primary text-xs font-bold uppercase tracking-widest mb-1">Roland Garros</span>
+<h4 class="font-bold text-lg">The Clay King Pursuit</h4>
+</div>
+</div>
+<div class="masonry-item relative group overflow-hidden rounded-xl bg-slate-800">
+<img class="w-full h-auto grayscale group-hover:grayscale-0 transition-all duration-500 scale-100 group-hover:scale-110" data-alt="Intense focus on player face during serve" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCF_ib_CHoJzTAz9GYl2cKO4VL4EoZm1GkoAfcBXMgB0H107CK3Yq6Skf43qnLYdVC3CPTsw5F0TtlvWIZsMTb-RV07WJlIXy89JHQ4LAeKEQT3aRZZSaHWv-kheqE7Pg7he78cDCBgS25I_eHq_6Vnj3kbcneKk4wFh5KwVYEt4Qha3mPUC0cOT7CKt0AU428h4dd9EOQ_xMLViyye5ape4aIMXHAecK9eey5eDyjOKogA9O486fjqcriC0ulNv_BLwsu2vQzFbpi"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-6">
+<span class="text-primary text-xs font-bold uppercase tracking-widest mb-1">US Open</span>
+<h4 class="font-bold text-lg">Precision &amp; Power</h4>
+</div>
+</div>
+<div class="masonry-item relative group overflow-hidden rounded-xl bg-slate-800">
+<img class="w-full h-auto grayscale group-hover:grayscale-0 transition-all duration-500 scale-100 group-hover:scale-110" data-alt="Wimbledon stadium grass court detail" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWdGfllHaGOAKUVt5Kr6JhdBWzwAgVPIvCzqixJQm0yP-hbRlwer0kfnO-T_B-NpHYZbilTLfdP_h3hPAddQfXuV4zU3_caQR9k4Hg4D9oA4QVu-eTcMpQo5QLlXTx7XWcAvahvVvAbTx2wEq9Trb1no4YHxj8ewf5YOO0Ch-fiTD_LZq4TCHk3IE7ibZ7cjztRxcJGaSkobIlnAAKHoLqeJYJRqNI7Hp4juForRoFu7LaT4oGBVwRJ5Ppi2PclRMvLXcYmRWdmNJj"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-6">
+<span class="text-primary text-xs font-bold uppercase tracking-widest mb-1">Wimbledon</span>
+<h4 class="font-bold text-lg">Grass Court Mastery</h4>
+</div>
+</div>
+<div class="masonry-item relative group overflow-hidden rounded-xl bg-slate-800">
+<img class="w-full h-auto grayscale group-hover:grayscale-0 transition-all duration-500 scale-100 group-hover:scale-110" data-alt="Close up of tennis racket impact" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkeADyhAlIHo68V6OkQELwpEKqjdR_NsehY2c8Y5hd8V_u6RTAqHm3yeu0CrsOKo25S8ISb57gHaFvXA2Aer8fb5uWVhtM0g9zKmpEYhDX41AxAB41BySmzvPu2pRXaYj80hlaof8T4ub6MhpLQ7vyPL4HcutgPG37lIwLaSZXT2uqFAo560MtFpCqVUBqo_u5pAqlfMAWE9CqusTiHoo7Nyvkk7cesqoLEAFjC_3IM_-V8vbIBY9F56cek3bcqg3PkYuatszIR_-C"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-6">
+<span class="text-primary text-xs font-bold uppercase tracking-widest mb-1">Training</span>
+<h4 class="font-bold text-lg">Behind the Scenes</h4>
+</div>
+</div>
+<div class="masonry-item relative group overflow-hidden rounded-xl bg-slate-800">
+<img class="w-full h-auto grayscale group-hover:grayscale-0 transition-all duration-500 scale-100 group-hover:scale-110" data-alt="Athlete celebrating with fans" src="https://lh3.googleusercontent.com/aida-public/AB6AXuChkRis6-FOL1cMhUhvkhntKBT33eWlNBrVAvKjrOfMT0URfvK-O4WELc3UTBZba3vPJJFz0JjDmgd2Zqf0r2LPqgJescXBIHdgxql5uif9K3LkEgaZfGiC3pw17z1JFpGFk7oczWZC2Q89mARTe0cmpEh-9fOfQC_PkrbplFiwQ4CCx8tyxOEvIWsGY_q5hqZsALAueR8dK_AIvOy6dZYO1TWxgocH8HujWY_K3xuozAbXr4DEKoJf5O39RHAEah_dwU31Xr19yRo6"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-6">
+<span class="text-primary text-xs font-bold uppercase tracking-widest mb-1">Fan Zone</span>
+<h4 class="font-bold text-lg">Community First</h4>
+</div>
+</div>
+</div>
+</section>
+<!-- Highlights Section -->
+<section class="bg-primary/5 py-24" id="videos">
+<div class="max-w-7xl mx-auto px-6">
+<h2 class="text-4xl font-extrabold font-display mb-12 text-center">MATCH <span class="text-primary">HIGHLIGHTS</span></h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Video Card 1 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-video rounded-xl overflow-hidden mb-4 border border-primary/20">
+<img class="w-full h-full object-cover" data-alt="Top court view with blurred player" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3q_8TSglF3OIAGTEaTXAKJq7AMXRlBVlWsOhl5gz-gBDCpMlE594bvqi4Vb4WAg8BsON0TYyeN_O_SAb-G4hkNp7GVSE86PywuuiyUWrrc2_iD1YDFldIfXhST0A-IuJA5yhYXBM9aiSQIZI50cfOmXufegduz0RIrSpmwvW_E6YTkPahHeE8aym6b-xacX5MCBIXPo2DBfVg0FjPHbtgjYF1egtboSLQTQpQuon4fm2ZGDj8RSp1IYe2eKuyN0rQdLaqwpqGQuG3"/>
+<div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+<div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center text-background-dark group-hover:scale-110 transition-transform">
+<span class="material-icons text-4xl ml-1">play_arrow</span>
+</div>
+</div>
+<div class="absolute bottom-3 right-3 bg-black/60 px-2 py-1 text-xs rounded">04:22</div>
+</div>
+<h3 class="font-bold text-xl mb-1 group-hover:text-primary transition-colors">Season's Top 5 Points</h3>
+<p class="text-slate-400 text-sm">A collection of unbelievable winners and defense.</p>
+</div>
+<!-- Video Card 2 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-video rounded-xl overflow-hidden mb-4 border border-primary/20">
+<img class="w-full h-full object-cover" data-alt="Training session gym environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBlXZSQ3DEdekVNu8gS-gPenJ-xT2EIxg9BWZy11ZcKCGINjzW6V89t8VjviYCNL6fX9UH_dP7SEss9zXgC3jRQZzH8gnXwtwxpTxHd_I0BY2xJBdqQaBRwfpInvDOsQoh9idTlUBzFVrbGJki9xsLhW2Mu-bxCBsV-wiphc4flRANKwIP0SuOqZTFNmb9Iql0_-_i0jcxuKuJCQ6oUFCSPzjrzpGdePcUkf0bBarD8anRRHdawypCyt0vO8DP-3ftvR6f2Bl36xYa"/>
+<div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+<div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center text-background-dark group-hover:scale-110 transition-transform">
+<span class="material-icons text-4xl ml-1">play_arrow</span>
+</div>
+</div>
+<div class="absolute bottom-3 right-3 bg-black/60 px-2 py-1 text-xs rounded">12:15</div>
+</div>
+<h3 class="font-bold text-xl mb-1 group-hover:text-primary transition-colors">Training Diaries: Ep 4</h3>
+<p class="text-slate-400 text-sm">Go behind the scenes of Alex's fitness regime.</p>
+</div>
+<!-- Video Card 3 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-video rounded-xl overflow-hidden mb-4 border border-primary/20">
+<img class="w-full h-full object-cover" data-alt="Press conference with microphones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyB_n69PXMZJ6iTxWm272QBU-THYCGSopiNoyrKJ2UtYIFX95UJoP9Xnm5_aUO14lug53JLkl0G-WDWP5wbp5XPJdbOm4jtQcwgykvsd8TPIigqcDmEMJVZ3OfOIFbWwj8WCaX5RcIIZXC4kJkHRfsfhvBZNcSRlwjQeF01tpjbunjcMNb5sa2J5RHFlkiKjzGDxABVOS-PNcSZ9BBKz5uTobP19aohRSlf1sLiNVPrI0_O16RrVlmimc7IVc8Ojzauxxn7z8x4RUk"/>
+<div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+<div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center text-background-dark group-hover:scale-110 transition-transform">
+<span class="material-icons text-4xl ml-1">play_arrow</span>
+</div>
+</div>
+<div class="absolute bottom-3 right-3 bg-black/60 px-2 py-1 text-xs rounded">08:45</div>
+</div>
+<h3 class="font-bold text-xl mb-1 group-hover:text-primary transition-colors">Post-Match Interview</h3>
+<p class="text-slate-400 text-sm">Reflections on the Quarter Final victory.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Tournament Calendar -->
+<section class="py-24 max-w-7xl mx-auto px-6" id="calendar">
+<h2 class="text-4xl font-extrabold font-display mb-12">UPCOMING <span class="text-primary">TOURNAMENTS</span></h2>
+<div class="space-y-4">
+<!-- Tournament Card 1 -->
+<div class="group flex flex-col md:flex-row items-center justify-between p-6 bg-white/5 border border-white/10 rounded-2xl hover:border-primary/50 transition-all gap-6">
+<div class="flex items-center gap-6 w-full md:w-auto">
+<div class="bg-primary/10 text-primary p-4 rounded-xl text-center min-w-[80px]">
+<span class="block text-2xl font-bold leading-none">26</span>
+<span class="text-[10px] uppercase font-bold tracking-widest">May</span>
+</div>
+<div>
+<h4 class="text-2xl font-bold">Roland Garros</h4>
+<div class="flex items-center gap-3 mt-1">
+<span class="flex items-center gap-1 text-sm text-slate-400">
+<span class="material-icons text-sm">location_on</span> Paris, France
+                                </span>
+<span class="w-1.5 h-1.5 rounded-full bg-orange-600"></span>
+<span class="text-sm text-slate-400">Clay</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-4 w-full md:w-auto justify-end">
+<button class="flex-1 md:flex-none border border-white/20 hover:border-primary hover:text-primary px-6 py-3 rounded-lg font-bold transition-all">DETAILS</button>
+<button class="flex-1 md:flex-none bg-primary text-background-dark px-6 py-3 rounded-lg font-bold hover:shadow-[0_0_20px_rgba(19,236,91,0.4)] transition-all">TICKETS</button>
+</div>
+</div>
+<!-- Tournament Card 2 -->
+<div class="group flex flex-col md:flex-row items-center justify-between p-6 bg-white/5 border border-white/10 rounded-2xl hover:border-primary/50 transition-all gap-6">
+<div class="flex items-center gap-6 w-full md:w-auto">
+<div class="bg-primary/10 text-primary p-4 rounded-xl text-center min-w-[80px]">
+<span class="block text-2xl font-bold leading-none">01</span>
+<span class="text-[10px] uppercase font-bold tracking-widest">July</span>
+</div>
+<div>
+<h4 class="text-2xl font-bold">Wimbledon</h4>
+<div class="flex items-center gap-3 mt-1">
+<span class="flex items-center gap-1 text-sm text-slate-400">
+<span class="material-icons text-sm">location_on</span> London, UK
+                                </span>
+<span class="w-1.5 h-1.5 rounded-full bg-green-600"></span>
+<span class="text-sm text-slate-400">Grass</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-4 w-full md:w-auto justify-end">
+<button class="flex-1 md:flex-none border border-white/20 hover:border-primary hover:text-primary px-6 py-3 rounded-lg font-bold transition-all">DETAILS</button>
+<button class="flex-1 md:flex-none bg-primary text-background-dark px-6 py-3 rounded-lg font-bold hover:shadow-[0_0_20px_rgba(19,236,91,0.4)] transition-all">TICKETS</button>
+</div>
+</div>
+<!-- Tournament Card 3 -->
+<div class="group flex flex-col md:flex-row items-center justify-between p-6 bg-white/5 border border-white/10 rounded-2xl hover:border-primary/50 transition-all gap-6 opacity-60 grayscale hover:opacity-100 hover:grayscale-0">
+<div class="flex items-center gap-6 w-full md:w-auto">
+<div class="bg-primary/10 text-primary p-4 rounded-xl text-center min-w-[80px]">
+<span class="block text-2xl font-bold leading-none">26</span>
+<span class="text-[10px] uppercase font-bold tracking-widest">Aug</span>
+</div>
+<div>
+<h4 class="text-2xl font-bold">US Open</h4>
+<div class="flex items-center gap-3 mt-1">
+<span class="flex items-center gap-1 text-sm text-slate-400">
+<span class="material-icons text-sm">location_on</span> New York, USA
+                                </span>
+<span class="w-1.5 h-1.5 rounded-full bg-blue-600"></span>
+<span class="text-sm text-slate-400">Hard</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-4 w-full md:w-auto justify-end">
+<button class="flex-1 md:flex-none border border-white/20 hover:border-primary hover:text-primary px-6 py-3 rounded-lg font-bold transition-all">DETAILS</button>
+<button class="flex-1 md:flex-none bg-primary text-background-dark px-6 py-3 rounded-lg font-bold hover:shadow-[0_0_20px_rgba(19,236,91,0.4)] transition-all">TICKETS</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Fan Zone & Social Feed -->
+<section class="py-24 bg-primary/5" id="fan-zone">
+<div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-3 gap-12">
+<!-- Poll Section -->
+<div class="lg:col-span-2">
+<h2 class="text-4xl font-extrabold font-display mb-8">FAN <span class="text-primary">VOTE</span></h2>
+<div class="bg-background-dark p-8 rounded-2xl border border-white/10 shadow-xl">
+<p class="text-xl font-bold mb-6">Point of the Month: March</p>
+<div class="space-y-4">
+<label class="flex items-center gap-4 p-4 rounded-xl border border-white/10 hover:bg-white/5 cursor-pointer transition-colors group">
+<input class="w-5 h-5 text-primary focus:ring-primary bg-transparent border-white/30" name="vote" type="radio"/>
+<div class="flex-1">
+<p class="font-bold">The Madrid Drop Shot</p>
+<p class="text-sm text-slate-400">vs. Sinner, QF</p>
+</div>
+<span class="text-primary font-bold">42%</span>
+</label>
+<label class="flex items-center gap-4 p-4 rounded-xl border border-primary/40 bg-primary/10 cursor-pointer transition-colors group">
+<input checked="" class="w-5 h-5 text-primary focus:ring-primary bg-transparent border-white/30" name="vote" type="radio"/>
+<div class="flex-1">
+<p class="font-bold">Baseline Forehand Winner</p>
+<p class="text-sm text-slate-400">vs. Djokovic, Final</p>
+</div>
+<span class="text-primary font-bold">58%</span>
+</label>
+<label class="flex items-center gap-4 p-4 rounded-xl border border-white/10 hover:bg-white/5 cursor-pointer transition-colors group">
+<input class="w-5 h-5 text-primary focus:ring-primary bg-transparent border-white/30" name="vote" type="radio"/>
+<div class="flex-1">
+<p class="font-bold">Overhead Smash Return</p>
+<p class="text-sm text-slate-400">vs. Tsitsipas, SF</p>
+</div>
+<span class="text-primary font-bold">12%</span>
+</label>
+</div>
+<button class="w-full mt-8 bg-primary text-background-dark py-4 rounded-xl font-extrabold hover:brightness-110 transition-all">SUBMIT VOTE</button>
+</div>
+</div>
+<!-- Social Widget -->
+<div>
+<h2 class="text-4xl font-extrabold font-display mb-8">SOCIAL <span class="text-primary">FEED</span></h2>
+<div class="space-y-4">
+<div class="bg-white/5 p-4 rounded-xl border border-white/10">
+<div class="flex items-center gap-3 mb-3">
+<img class="w-10 h-10 rounded-full object-cover" data-alt="Small profile portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDt3Cjzb1PI0kABrF1cDusnbch5XeiIC9Rbj_BDo77CmpLDfIjHRNgO0HmyLusZg8srp4xqgth3HCKRiHTNWBLmv8IDO8GZ17aw54Zvx_wojte4pFqsKjYo1giqc4lH1uA_6AmPDhD5ETTG3-2mq31IVj13Np2tjHioBn4oQ6q0_GROlKcfr_-bBpvfXjbvwNePatjSOw3fI_a45kEhhpHJZiz84Ynf1cLIpFC2_Y35MoBfiACksoFbFfcyJ1iYmx4BL5y7UUnZJjg"/>
+<div>
+<p class="font-bold text-sm">@alcaraz03</p>
+<p class="text-xs text-slate-400">2 hours ago on X</p>
+</div>
+</div>
+<p class="text-sm leading-relaxed mb-3">Ready for the clay season! Training has been intense but feeling stronger than ever. Let's go! 🎾🇪🇸 #Vamos #Tennis</p>
+<div class="flex items-center gap-4 text-slate-400">
+<span class="flex items-center gap-1 text-xs"><span class="material-icons text-sm">favorite</span> 12.4k</span>
+<span class="flex items-center gap-1 text-xs"><span class="material-icons text-sm">repeat</span> 2.1k</span>
+</div>
+</div>
+<div class="bg-white/5 p-4 rounded-xl border border-white/10">
+<div class="flex items-center gap-3 mb-3">
+<img class="w-10 h-10 rounded-full object-cover" data-alt="Small profile portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfHPUW2wnI0hL-ZBLmLeJCSXyMMN5b0RO3x6s2-NAMjG1OVbmgew_814lJR6OFBnELC2y9ZE75pGfoh6OGn_XGg0oJsNp4HP0XU_SwYIhcm_tSeib_-iA0fOwpaAPK6LJ13jHbjrMFCv-svNSZoruLwP59zX9ihp6G8BbKwhFZIFIlacUaUmhXqaSdCh5pJvkWpizdam0whfjFrVX4hK7De4cqXJURlYvPRqjs9O7a2UneXVRqQR7U7sBv7M1TnuP1w2y6L055jQJH"/>
+<div>
+<p class="font-bold text-sm">@alcaraz03</p>
+<p class="text-xs text-slate-400">Yesterday on Instagram</p>
+</div>
+</div>
+<img class="w-full h-32 object-cover rounded-lg mb-3" data-alt="Alex signing autographs" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFhzgH4x8HT98RjBy250AuOcrA1I8eiq8gD5GrqRCFBqlJXDxYiI4TNGS99HVRGaeUx2sDiwy8lMz1Jz9nuE6Wzqn7MEsJuoXeyiInJEkKG1XY229RUebjJ6DUCpKqywgRcDkcr3dmpD1jo99uKedj9LrQKll9R0BUVoas_9NuRjZ4Aw8nraj8feOI_EgvdXhGJkqpgt0bA3EHq6H8HaOJMs4YKokOAQrT7vZugf6iGUngTUoQX-Q6u6J_kDBRzixV8iumSRPJrNv5"/>
+<p class="text-sm leading-relaxed">The support in Madrid was unmatched. Thank you everyone! ❤️</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-background-dark border-t border-white/10 pt-20 pb-10">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-20">
+<div class="lg:col-span-2">
+<div class="flex items-center gap-2 mb-6">
+<div class="w-8 h-8 bg-primary rounded-lg flex items-center justify-center">
+<span class="text-background-dark font-extrabold text-lg">AA</span>
+</div>
+<span class="font-display font-bold text-lg tracking-tighter">ALCARAZ</span>
+</div>
+<h3 class="text-2xl font-bold mb-4">JOIN THE INNER CIRCLE</h3>
+<p class="text-slate-400 mb-6 max-w-sm">Get exclusive content, early access to match tickets, and personal updates directly from Alex.</p>
+<form class="flex gap-2 max-w-md">
+<input class="flex-1 bg-white/5 border-white/10 rounded-lg focus:border-primary focus:ring-0 placeholder:text-slate-600" placeholder="Your email address" type="email"/>
+<button class="bg-primary text-background-dark px-6 py-2 rounded-lg font-bold hover:brightness-110 transition-all">SUBSCRIBE</button>
+</form>
+</div>
+<div>
+<h4 class="font-bold mb-6 text-slate-500 uppercase tracking-widest text-xs">Quick Links</h4>
+<ul class="space-y-4 font-medium">
+<li><a class="hover:text-primary transition-colors" href="#">Biography</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Match Archive</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Press Kits</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Merchandise</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-6 text-slate-500 uppercase tracking-widest text-xs">Follow Alex</h4>
+<div class="flex flex-wrap gap-4">
+<a class="w-12 h-12 rounded-lg bg-white/5 flex items-center justify-center hover:bg-primary hover:text-background-dark transition-all" href="#">
+<svg class="w-6 h-6 fill-current" viewbox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg>
+</a>
+<a class="w-12 h-12 rounded-lg bg-white/5 flex items-center justify-center hover:bg-primary hover:text-background-dark transition-all" href="#">
+<svg class="w-6 h-6 fill-current" viewbox="0 0 24 24"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.84 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"></path></svg>
+</a>
+<a class="w-12 h-12 rounded-lg bg-white/5 flex items-center justify-center hover:bg-primary hover:text-background-dark transition-all" href="#">
+<svg class="w-6 h-6 fill-current" viewbox="0 0 24 24"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 4-8 4z"></path></svg>
+</a>
+</div>
+</div>
+</div>
+<div class="border-t border-white/5 pt-10 flex flex-col md:flex-row items-center justify-between gap-6 text-sm text-slate-500">
+<p>© 2024 Alex Alcaraz Management. All rights reserved.</p>
+<div class="flex items-center gap-8">
+<a class="hover:text-white transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-white transition-colors" href="#">Terms of Service</a>
+<a class="hover:text-white transition-colors" href="#">Cookie Policy</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
